@@ -1,0 +1,209 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Container for the whole app */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: 'Inter', sans-serif;
+}
+
+/* The card surrounding the list */
+.todolist {
+  background: white;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 540px;
+}
+
+h1 {
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+}
+
+/* Input and Add Button alignment */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 30px;
+ 
+}
+
+input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  border-radius: 30px;
+  padding: 10px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+ 
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* List styling */
+#list-container {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+li:hover {
+  background-color: #fafafa;
+}
+
+/* Interactive task text */
+li span {
+  cursor: pointer;
+  flex-grow: 1;
+}
+
+/* Style for completed tasks */
+.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Delete button "X" */
+li button {
+  background-color: transparent;
+  color: #ff4d4f;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+li button:hover {
+  background-color: #fff1f0;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.logout-btn {
+  background: #ff4d4f !important;
+  border-radius: 4px !important;
+  padding: 5px 10px !important;
+  font-size: 0.8rem !important;
+}
+
+
+/*sign up page*/
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.auth-card h2 { margin-bottom: 10px; color: #333; }
+
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.btn-primary:hover { background: #5e3b85; }
+
+.auth-message { margin-top: 15px; color: #d9534f; font-size: 14px; }
+
+.auth-footer { margin-top: 20px; font-size: 14px; }
+.auth-footer span { color: #764ba2; cursor: pointer; font-weight: bold; }
+
+.auth-error {
+  color: #ff4d4f;
+  background-color: #fff2f0;
+  border: 1px solid #ffccc7;
+  padding: 8px;
+  border-radius: 4px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.header-row {
+  display: flex;
+  
+  padding: 10px 0;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee; /* Adds a subtle separator line */
+}
+
+
+.logout-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #cc0000;
+}
